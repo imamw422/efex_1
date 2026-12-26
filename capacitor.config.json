@@ -1,0 +1,18 @@
+{
+  "appId": "id.imp.vocalfx",
+  "appName": "IMP VOCAL FX",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "BluetoothLe": {
+      "displayStrings": {
+        "scanning": "Mencari alat...",
+        "cancel": "Batal",
+        "availableDevices": "Alat yang ditemukan",
+        "noDeviceFound": "Alat tidak ditemukan"
+      }
+    }
+  }
+}
